@@ -8,7 +8,7 @@ binds {
     Mod+ALT+L                           hotkey-overlay-title="Lock Screen: Noctalia" { spawn-sh "noctalia msg session lock"; }
     Mod+Shift+Q                         hotkey-overlay-title="Session Menu: Noctalia" { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+V                               hotkey-overlay-title="Open Clipboard History" { spawn-sh "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
-    Mod+E                               hotkey-overlay-title="File Manager: Thunar" { spawn "thunar"; }
+    Mod+E                               hotkey-overlay-title="File Manager: Luciole" { spawn "luciole"; }
     Ctrl+Escape                         hotkey-overlay-title="System Activity: btop" { spawn "ghostty" "-e" "btop"; }
     // ─── Media Controls ───
     XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }

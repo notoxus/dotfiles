@@ -64,4 +64,4 @@ show_dots = true
 show_instance_count = true
 launcher_position = "none"
 launcher_icon = "search"
-pinned = [ "thunar" ]
+pinned = [ "dev.noctalia.luciole" ]

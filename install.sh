@@ -133,7 +133,7 @@ check_component() {
     niri)
       check_dependency niri required niri Niri
       check_dependency niri required noctalia 'Noctalia v5 CLI'
-      check_dependency niri optional thunar 'File manager (Mod+E)'
+      check_dependency niri optional luciole 'File manager (Mod+E)'
       check_dependency niri optional wl-mirror 'Duplicate display mode (Mod+P)'
       check_dependency niri optional jq 'Display mode script'
       ;;

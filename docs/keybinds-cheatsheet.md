@@ -14,7 +14,7 @@
 | `Ctrl + Alt + T` | Open Terminal (Ghostty) |
 | `Mod + Space` / `Alt + F2` | Noctalia launcher |
 | `Mod + B` | Firefox |
-| `Mod + E` | Thunar |
+| `Mod + E` | Luciole |
 | `Mod + V` | Open Clipboard History |
 | `Ctrl + Esc` | System Activity (btop) |
 | `Mod + Alt + L` | Lock screen |

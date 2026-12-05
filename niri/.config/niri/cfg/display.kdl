@@ -6,6 +6,6 @@
 // My laptop panel
 output "eDP-1" {
     mode "2560x1600@165.000"
-    scale 1.75
+    scale 1.5
     variable-refresh-rate on-demand=true
 }

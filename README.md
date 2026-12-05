@@ -150,7 +150,7 @@ The `fastfetch` and `nvim` configurations are deployed by `all`. `btop` and
 ./install.sh yazi
 ```
 
-`Mod + E` opens Thunar. Run `y` in Zsh to launch Yazi and continue in the
+`Mod + E` opens Luciole. Run `y` in Zsh to launch Yazi and continue in the
 directory selected there; quit Yazi with `q` to change directory or `Q` to keep
 the current one.
 
